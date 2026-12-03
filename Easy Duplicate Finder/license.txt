@@ -1,0 +1,7 @@
+
+
+Product: Easy Duplicate Finder
+
+Build: 8.0.0.0
+
+License: Y4M-E2A-EQS

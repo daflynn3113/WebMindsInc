@@ -1,0 +1,25 @@
+
+
+DPC Windows + macOS
+-------------------
+
+[DONE] Added support for image rotation (adjustable via the "Analyze image rotation (ignore EXIF)" option in the app settings)
+[DONE] Added new "Skip cloud-synced files (don't download on access)" option in the app settings
+[DONE] Added new "Automatically remove resolved items from results list" option in the app settings
+[No change needed] Settings -> Language: UI is now updated immediately using the selected language
+[DONE] Added the "Enable removable media detection" option in settings. This option is available in Windows version only and enabled by default.
+[DONE] Disabling it prevents DPC from auto switching to Mobile SmartScan mode when a portable device is connected to user's PC
+[No change needed] Mobile SmartScan: better detection of plugged device type, recognize portable disk devices and keep standard scan mode for them
+[DONE] Export to Excel: added support for XLSX
+[No Change needed] MultiView / TheatreView mass selection
+[DONE] Fragment Search: Similarity Threshold trackbar is disabled for partially selected images, because it is actually ignored in this case
+[No change needed] Folder selection area made clickable to add folders in the list
+[DONE] Added the "Register Now" item in the app main menu (visible for unregistered users only)
+[No change needed] Auto select current file when moving or replacing with symbolic/hard link
+[No change needed] Before delete/move/replace operation DPC will show file name when only one file selected, show number of selected files otherwise
+
+
+DPC macOS X  
+-----------
+[No change needed] macOS: application auto-update didn't work on MacOS
+[DONE] macOS: Protect the Photos Library (allow scanning it only with the specialized Mac Photos Scan mode) + corresponding option in the app settings
